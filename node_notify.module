@@ -562,7 +562,7 @@ function node_notify_is_subscribed($nid, $uid, $email = '') {
     $query->condition('uid', $uid);
   }
   if ($result = $query->execute()) {
-    return (boolean) $result->fetchColumn();
+    return (bool) $result->fetchColumn();
   }
   return FALSE;
 }
